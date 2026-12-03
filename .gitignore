@@ -1,0 +1,30 @@
+# Model weights and large experiment artifacts
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+logs/
+runs/
+wandb/
+
+# Python and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.venv/
+venv/
+envs/
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# IDE and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

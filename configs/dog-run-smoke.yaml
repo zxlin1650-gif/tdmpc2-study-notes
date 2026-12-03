@@ -1,0 +1,15 @@
+# Record of the Hydra overrides used in the verified smoke test.
+# This is not a complete copy of the official tdmpc2/config.yaml.
+task: dog-run
+obs: state
+steps: 6000
+eval_freq: 3000
+eval_episodes: 1
+enable_wandb: false
+save_video: false
+compile: false
+save_agent: true
+exp_name: smoke
+
+# Runtime environment variable, not a Hydra parameter.
+mujoco_gl: glfw

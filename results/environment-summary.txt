@@ -1,0 +1,35 @@
+Verified smoke-test environment
+===============================
+Date: 2026-12-02
+GPU: NVIDIA GeForce RTX 4090, 24 GB
+CPU allocation: 10 vCPU
+Memory allocation: 60 GB
+NVIDIA driver: 550.54.14
+nvidia-smi reported CUDA support: 12.4
+Python: 3.11.18
+PyTorch: 2.7.1+cu118
+Conda: 24.11.3
+Base image: PyTorch 2.7.0 / Ubuntu 24.04
+Persistent storage mount: /root/shared-nvme
+Conda environment: /root/shared-nvme/envs/tdmpc2
+
+Verified task
+-------------
+Suite: DMControl
+Task: dog-run
+Observation mode: state
+Observation shape: (223,)
+Action dimension: 38
+Latent dimension: 512
+Learnable parameters: 5,159,082
+Replay-buffer capacity in this smoke run: 6,000
+Training steps: 6,000
+Approximate wall-clock time: 5 minutes 56 seconds
+Final checkpoint size: 44,602,671 bytes (about 43 MB)
+
+Notes
+-----
+- The concrete container identifier and user-specific credentials are omitted.
+- CUDA 12.4 is the driver's reported capability; the installed PyTorch wheel
+  identifies itself as 2.7.1+cu118.
+- No checkpoint or private experiment artifact is committed to this repository.
