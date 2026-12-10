@@ -5,9 +5,9 @@ obs: state
 steps: 6000
 eval_freq: 3000
 eval_episodes: 1
-enable_wandb: false
+enable_wandb: false    #关闭 Weights & Biases 在线实验记录服务。
 save_video: false
-compile: false
+compile: false         #关闭模型编译加速，减少首次运行的编译开销和排错复杂度；仍然正常训练。
 save_agent: true
 exp_name: smoke
 
