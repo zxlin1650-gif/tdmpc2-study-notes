@@ -12,4 +12,4 @@ save_agent: true
 exp_name: smoke
 
 # Runtime environment variable, not a Hydra parameter.
-mujoco_gl: glfw
+mujoco_gl: glfw       #MuJoCo 使用的 OpenGL 后端。为模拟器选择一种图形运行方式。即使不保存视频，环境初始化时也可能涉及它。
